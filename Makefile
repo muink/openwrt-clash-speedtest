@@ -5,13 +5,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=clash-speedtest
-PKG_VERSION:=1.8.8
+PKG_VERSION:=1.9.0
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/faceair/clash-speedtest/tar.gz/refs/tags
 PKG_SOURCE_URL_FILE:=v$(PKG_VERSION)
-PKG_HASH:=2bc13a630866545585a8ab924515a6fa38e1236fef18f5cda1acbfa734384a24
+PKG_HASH:=1326011b082a595117bb5c84ef21f691d5caf2c90560fee4edc12ecc6f64484a
 
 PKG_MAINTAINER:=Anya Lin <hukk1996@gmail.com>
 PKG_LICENSE:=MIT
